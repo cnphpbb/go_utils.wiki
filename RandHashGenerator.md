@@ -1,6 +1,3 @@
-Rand Hash Generator
-========
-
 [README文件](https://github.com/cnphpbb/go_utils/tree/master/randHashGenerator)
 
 * 采用了`crypto/rand`来生产0～9，A～Z，a~z的随机字符串。可以用于生成密码，盐值，命名文件等。
